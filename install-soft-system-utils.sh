@@ -9,6 +9,10 @@ echo ""
 echo "- Installing packages for system utilities ... "
 echo ""
 
+## paru AUR Helper
+sudo pacman -S --noconfirm --disable-download-timeout --needed paru
+##
+
 ## Mint Stick Utility
 paru -S --noconfirm --needed --removemake mintstick-git
 ##
