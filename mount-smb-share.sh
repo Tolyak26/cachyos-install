@@ -4,9 +4,9 @@
 # Формат:
 # "//server/share:/mnt/point:mount-label:/path/to/credentials"
 SMB_SHARES=(
-    "//192.168.1.15/ntfs_1_2tb:/mnt/smb_ntfs_1_2tb:smb_ntfs_1_2tb:/root/.smb_cred_share1"
-    "//192.168.1.15/ntfs_2_4tb:/mnt/smb_ntfs_2_4tb:smb_ntfs_2_4tb:/root/.smb_cred_share2"
-    "//192.168.1.15/ntfs_3_2tb:/mnt/smb_ntfs_3_2tb:smb_ntfs_3_2tb:/root/.smb_cred_share3"
+    "//192.168.1.5/ntfs_1_2tb:/mnt/smb_ntfs_1_2tb:smb_ntfs_1_2tb:/root/.smb_cred_share1"
+    "//192.168.1.5/ntfs_2_4tb:/mnt/smb_ntfs_2_4tb:smb_ntfs_2_4tb:/root/.smb_cred_share2"
+    "//192.168.1.5/ntfs_3_2tb:/mnt/smb_ntfs_3_2tb:smb_ntfs_3_2tb:/root/.smb_cred_share3"
 )
 
 FS_TYPE="cifs"
