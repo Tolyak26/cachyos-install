@@ -57,4 +57,4 @@ kwriteconfig6 --file powerdevilrc --group General --key pausePlayersOnSuspend fa
 
 kwriteconfig6 --file kcminputrc --group "Libinput" --group "11944" --group "8707" --group "Wings Tech Gaming Mouse" --key "ScrollMethod" 0
 
-kwriteconfig6 --file plasmashellrc --group "PlasmaViews" --group "Panel 23" --group "Defaults" --key thickness 44
+#kwriteconfig6 --file plasmashellrc --group "PlasmaViews" --group "Panel 23" --group "Defaults" --key thickness 44

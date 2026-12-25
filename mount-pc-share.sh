@@ -4,8 +4,8 @@
 # Формат:
 # "//server/share:/mnt/point:mount-label:/path/to/credentials"
 LOCAL_SHARES=(
-    "/dev/sdb1:/mnt/sdb1:ntfs3:ssd_ntfs_2_1tb"
-    "/dev/nvme0n1p1:/mnt/nvme0n1p1:ext4:nvme_ext4_3_2tb"
+    "/dev/sdb1:/mnt/sdb1:ntfs3:Files"
+    "/dev/nvme0n1p1:/mnt/nvme0n1p1:ext4:Games"
 )
 
 FSTAB="/etc/fstab"
